@@ -17,5 +17,5 @@ I work on CI/CD automation, containers, Kubernetes, cloud infrastructure and ful
 ## Technologies
 
 - **DevOps:** Docker, Kubernetes, Helm, Jenkins, SonarQube
-- **Cloud and infrastructure:** AWS (EKS, VPC), Terraform
+- **Cloud and infrastructure:** AWS and Terraform (training)
 - **Development:** C#, .NET, ASP.NET MVC, JavaScript, React
