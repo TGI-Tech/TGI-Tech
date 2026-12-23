@@ -28,10 +28,10 @@ flowchart LR
 
 ## Skills
 
-- **In these projects:** Docker, Docker Compose, Kubernetes, Helm, Python, scikit-learn, MLflow, FastAPI, Prometheus, Grafana, Jenkins, SonarQube, C#, .NET, JavaScript, React
+- **In these projects:** Docker, Docker Compose, Kubernetes, Helm, Python, scikit-learn, MLflow, FastAPI, Prometheus, Grafana, GitHub Actions, Jenkins, SonarQube, C#, .NET, JavaScript, React
 - **From my diplomas:** networking, Linux, Windows Server, PowerShell automation, SQL Server
 - **In training:** AWS, Terraform, Amazon EKS, Azure fundamentals
-- **Learning now:** GitHub Actions, Kubeflow
+- **Learning now:** running these projects on AWS, Kubeflow
 
 ## Education
 
