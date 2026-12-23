@@ -11,7 +11,7 @@ I work on CI/CD automation, containers, Kubernetes, cloud infrastructure and ful
 | Project | What it shows | Technologies |
 |---|---|---|
 | [docker-setup](https://github.com/TGI-Tech/docker-setup) | A .NET API built and run in a container with a multi-stage Dockerfile | .NET 8, Docker, Docker Compose |
-| [PrettyPrincessDevopsDeployment](https://github.com/TGI-Tech/PrettyPrincessDevopsDeployment) | Demo online shop with catalog, cart and checkout ([live demo](https://tgi-tech.github.io/PrettyPrincessDevopsDeployment/)) | React, React Router, Bootstrap |
+| [PrettyPrincessDevopsDeployment](https://github.com/TGI-Tech/PrettyPrincessDevopsDeployment) | Demo online shop with catalog, cart and order history ([live demo](https://tgi-tech.github.io/PrettyPrincessDevopsDeployment/)) | React, React Router, Bootstrap |
 | [shopping-cart](https://github.com/TGI-Tech/shopping-cart) | Jenkins pipeline that runs SonarQube code analysis from a container | Jenkins, SonarQube, Docker |
 
 ## Technologies
