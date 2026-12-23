@@ -4,7 +4,7 @@
 
 I package applications in containers, deploy them with Kubernetes and Helm, and put machine learning models into service with monitoring. My background combines software development, networking and Linux.
 
-[Portfolio](https://tgi-tech.github.io/guytchoffo.github.io/v2/) · [LinkedIn](https://www.linkedin.com/in/guyrogertchoffo/)
+[Portfolio](https://tgi-tech.github.io/guytchoffo.github.io/v2/) · [LinkedIn](https://www.linkedin.com/in/guy-roger-tchoffo-6091872b1/)
 
 ## Experience
 
@@ -52,4 +52,4 @@ flowchart LR
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/guyrogertchoffo/) · [Email](mailto:taguytgi@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/guy-roger-tchoffo-6091872b1/) · [Email](mailto:taguytgi@gmail.com)
