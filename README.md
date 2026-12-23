@@ -1,6 +1,6 @@
 # Guy Roger Tchoffo
 
-**DevOps Engineer, Canada** · English and French
+**AI/ML and DevOps Engineer, Canada** · English and French
 
 I package applications in containers, deploy them with Kubernetes and Helm, and put machine learning models into service with monitoring. My background combines software development, networking and Linux.
 
@@ -10,7 +10,8 @@ I package applications in containers, deploy them with Kubernetes and Helm, and 
 
 | Role | Company | Dates |
 |---|---|---|
-| DevOps Engineer (contractor) | EK-Tech Solutions, Houston, TX | January 2022 to present |
+| AI/ML Engineer | Tynda AI | January 2026 to present |
+| DevOps Engineer (contractor) | EK-Tech Solutions, Houston, TX | January 2022 to December 2025 |
 | DevOps Engineer | Wawanesa Group, Winnipeg, MB (remote) | 2018 to 2022 |
 | Business Owner | TGI Technologies, Libreville, Gabon | 2016 to 2021 |
 | Linux System and Network Administrator | Kenco Group, Libreville, Gabon | 2011 to 2016 |
